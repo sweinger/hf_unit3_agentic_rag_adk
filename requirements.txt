@@ -1,0 +1,7 @@
+google-adk
+pandas
+numpy
+rank-bm25
+huggingface-hub
+python-dotenv
+datasets
