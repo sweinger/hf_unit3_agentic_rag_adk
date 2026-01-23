@@ -81,6 +81,60 @@ This will execute a series of predefined queries:
 - Follow-up questions using conversation context
 - Preparation for conversations with specific guests
 
+Expected output:
+```
+User's Query:
+What's the weather like in Paris tonight? Will it be suitable for our fireworks display?
+🎩 Alfred's Response:
+The weather in Paris tonight is windy with a temperature of 68°F. It might not be suitable for a fireworks display due to the windy conditions.
+
+User's Query:
+One of our guests is from Qwen. What can you tell me about their most popular model?
+🎩 Alfred's Response:
+The most popular model from Qwen is Qwen/Qwen2.5-3B-Instruct, with over 15 million downloads.
+
+User's Query:
+Tell me about 'Lady Ada Lovelace'. What's her background and how is she related to me?
+🎩 Alfred's Response:
+Of course. Lady Ada Lovelace is your best friend.
+
+She is a distinguished mathematician and is celebrated for her pioneering work in mathematics and computing. She is often referred to as the first computer programmer for her work on Charles Babbage's Analytical Engine.
+
+Her background is quite fascinating. She was born Augusta Ada Byron, the daughter of the poet Lord Byron. Her mother, Annabella Milbanke, ensured she received a rigorous education in mathematics and science, which was quite unusual for a woman of her time. This upbringing was a deliberate effort to steer her away from her father's more "poetic" and unpredictable nature. Her association with Charles Babbage and her work on his proposed mechanical general-purpose computer, the Analytical Engine, solidified her place in history.
+
+User's Query:
+What projects is she currently working on?
+🎩 Alfred's Response:
+While Lady Ada Lovelace is not working on any projects in the contemporary sense, as she passed away in 1852, her legacy continues to inspire and influence numerous modern initiatives. Her vision for the potential of computers is more relevant today than ever.
+
+For instance, Nvidia recently named their latest graphics processing unit microarchitecture "Ada Lovelace." The Royal Mint has also issued commemorative £2 coins in her honor. There is even a planned AI demonstration for February 2025 that aims to "reanimate" her legacy and her partnership with Charles Babbage through AI-driven storytelling.
+
+So, while you can't ask her about her current work, you can see her influence in many areas of modern technology and science.
+
+User's Query:
+I need to speak with 'Dr. Nikola Tesla' about recent advancements in wireless energy. Can you help me prepare for this conversation?
+🎩 Alfred's Response:
+Of course. It would be a pleasure to help you prepare for your conversation with Dr. Nikola Tesla, your old friend from your university days.
+
+Based on his past work and recent patent, here are a few topics you could discuss to engage him in a meaningful conversation about wireless energy:
+
+*   **His New Patent:** He has recently patented a new wireless energy transmission system. You could start by congratulating him and asking him to elaborate on it. You might ask:
+    *   "I heard you've patented a new wireless energy system. How does it improve upon your earlier work?"
+    *   "What are the most exciting potential applications of your new system?"
+
+*   **The Wardenclyffe Tower:** You could show your knowledge of his past endeavors by bringing up the Wardenclyffe Tower. This was his ambitious project for a "World Wireless System." You could ask:
+    *   "Reflecting on your Wardenclyffe Tower project, what were the biggest lessons you learned, and how have they informed your new patent?"
+    *   "Your vision for Wardenclyffe was to provide wireless power to the entire globe. Is that still your ultimate goal?"
+
+*   **The Science Behind It:** His theories were revolutionary for his time, involving the use of the Earth and its atmosphere as electrical conductors. You could delve into the science with questions like:
+    *   "I'm fascinated by your theories on using the Earth's resonance. Is that still a key component of your new system?"
+    *   "How have modern advancements in materials and technology helped you overcome some of the challenges you faced in the past?"
+
+*   **Personal Touch:** For a bit of small talk to break the ice, you might want to ask him about his passion for pigeons.
+
+He would be delighted to discuss his work with you. I hope this helps you have a fascinating conversation
+```
+
 ### Custom Queries
 
 You can modify `app.py` or create your own script:
