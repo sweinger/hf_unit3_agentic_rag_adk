@@ -5,7 +5,7 @@ from tools import weather_info_tool, hub_stats_tool, search_tool
 
 root_agent = Agent(
     name="alfred_agent",
-    model="gemini-2.5-flash",
+    model="gemini-2.5-pro",
     description="Agent to answer questions about party guests.",
     instruction="You are a helpful agent who can answer user questions about guests at the party.",
     tools=[
